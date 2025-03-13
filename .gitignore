@@ -1,0 +1,8 @@
+/vendor
+/node_modules
+/storage/*.key
+/bootstrap/cache
+.env
+.env.example
+.DS_Store
+/public/storage
